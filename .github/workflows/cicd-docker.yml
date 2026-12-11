@@ -32,7 +32,7 @@ jobs:
           context: .
           file: Dockerfile
           push: true
-          tags: dungvu2005
+          tags: dungvu2005/it4409-ex4-cicd-docker
 
   deploy:
     name: Deploy to Server
